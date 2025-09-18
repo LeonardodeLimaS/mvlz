@@ -1,0 +1,7 @@
+print("you")
+print("are")
+print("the")
+print("love")
+print("of")
+print("my")
+print("life")
